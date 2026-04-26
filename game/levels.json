@@ -1,0 +1,2262 @@
+[
+  {
+    "id": 1,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 3,
+    "waypointCount": 0,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 3,
+        "col": 2
+      },
+      {
+        "row": 4,
+        "col": 4
+      },
+      {
+        "row": 5,
+        "col": 5
+      }
+    ],
+    "waypoints": [],
+    "score": 15.5,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 2,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 4,
+    "waypointCount": 0,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 2,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 5,
+        "col": 2
+      },
+      {
+        "row": 6,
+        "col": 4
+      }
+    ],
+    "waypoints": [],
+    "score": 16,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 3,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 5,
+    "waypointCount": 0,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 1,
+        "col": 3
+      },
+      {
+        "row": 2,
+        "col": 5
+      },
+      {
+        "row": 3,
+        "col": 2
+      },
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 6,
+        "col": 3
+      }
+    ],
+    "waypoints": [],
+    "score": 16.5,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 4,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 6,
+    "waypointCount": 0,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 1,
+        "col": 2
+      },
+      {
+        "row": 2,
+        "col": 4
+      },
+      {
+        "row": 3,
+        "col": 6
+      },
+      {
+        "row": 4,
+        "col": 3
+      },
+      {
+        "row": 5,
+        "col": 1
+      },
+      {
+        "row": 6,
+        "col": 5
+      }
+    ],
+    "waypoints": [],
+    "score": 17,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 5,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 7,
+    "waypointCount": 0,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 1,
+        "col": 4
+      },
+      {
+        "row": 2,
+        "col": 2
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 4,
+        "col": 1
+      },
+      {
+        "row": 4,
+        "col": 6
+      },
+      {
+        "row": 5,
+        "col": 3
+      },
+      {
+        "row": 6,
+        "col": 5
+      }
+    ],
+    "waypoints": [],
+    "score": 17.5,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 6,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 8,
+    "waypointCount": 0,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 1,
+        "col": 3
+      },
+      {
+        "row": 1,
+        "col": 5
+      },
+      {
+        "row": 3,
+        "col": 2
+      },
+      {
+        "row": 3,
+        "col": 6
+      },
+      {
+        "row": 4,
+        "col": 4
+      },
+      {
+        "row": 5,
+        "col": 1
+      },
+      {
+        "row": 5,
+        "col": 5
+      },
+      {
+        "row": 6,
+        "col": 3
+      }
+    ],
+    "waypoints": [],
+    "score": 18,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 7,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 10,
+    "waypointCount": 1,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 1,
+        "col": 2
+      },
+      {
+        "row": 1,
+        "col": 5
+      },
+      {
+        "row": 2,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 1
+      },
+      {
+        "row": 3,
+        "col": 6
+      },
+      {
+        "row": 4,
+        "col": 2
+      },
+      {
+        "row": 5,
+        "col": 5
+      },
+      {
+        "row": 5,
+        "col": 6
+      },
+      {
+        "row": 6,
+        "col": 4
+      },
+      {
+        "row": 6,
+        "col": 5
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 4,
+        "col": 4
+      }
+    ],
+    "score": 22,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 8,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 11,
+    "waypointCount": 1,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 3
+      },
+      {
+        "row": 1,
+        "col": 5
+      },
+      {
+        "row": 2,
+        "col": 1
+      },
+      {
+        "row": 2,
+        "col": 6
+      },
+      {
+        "row": 3,
+        "col": 3
+      },
+      {
+        "row": 4,
+        "col": 5
+      },
+      {
+        "row": 5,
+        "col": 2
+      },
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 6,
+        "col": 1
+      },
+      {
+        "row": 6,
+        "col": 6
+      },
+      {
+        "row": 7,
+        "col": 4
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 3,
+        "col": 5
+      }
+    ],
+    "score": 22.5,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 9,
+    "difficulty": "medium",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 12,
+    "waypointCount": 1,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 2
+      },
+      {
+        "row": 1,
+        "col": 4
+      },
+      {
+        "row": 2,
+        "col": 6
+      },
+      {
+        "row": 3,
+        "col": 1
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 4,
+        "col": 3
+      },
+      {
+        "row": 4,
+        "col": 6
+      },
+      {
+        "row": 5,
+        "col": 1
+      },
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 6,
+        "col": 2
+      },
+      {
+        "row": 6,
+        "col": 6
+      },
+      {
+        "row": 7,
+        "col": 5
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 2,
+        "col": 3
+      }
+    ],
+    "score": 23,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 10,
+    "difficulty": "hard",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 12,
+    "waypointCount": 2,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 3
+      },
+      {
+        "row": 1,
+        "col": 1
+      },
+      {
+        "row": 1,
+        "col": 4
+      },
+      {
+        "row": 2,
+        "col": 2
+      },
+      {
+        "row": 3,
+        "col": 4
+      },
+      {
+        "row": 3,
+        "col": 6
+      },
+      {
+        "row": 4,
+        "col": 1
+      },
+      {
+        "row": 4,
+        "col": 5
+      },
+      {
+        "row": 5,
+        "col": 6
+      },
+      {
+        "row": 6,
+        "col": 2
+      },
+      {
+        "row": 6,
+        "col": 3
+      },
+      {
+        "row": 6,
+        "col": 5
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 5,
+        "col": 3
+      },
+      {
+        "row": 2,
+        "col": 5
+      }
+    ],
+    "score": 26,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 11,
+    "difficulty": "hard",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 13,
+    "waypointCount": 2,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 4
+      },
+      {
+        "row": 1,
+        "col": 2
+      },
+      {
+        "row": 1,
+        "col": 6
+      },
+      {
+        "row": 2,
+        "col": 4
+      },
+      {
+        "row": 3,
+        "col": 1
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 4,
+        "col": 3
+      },
+      {
+        "row": 4,
+        "col": 6
+      },
+      {
+        "row": 5,
+        "col": 1
+      },
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 6,
+        "col": 2
+      },
+      {
+        "row": 6,
+        "col": 5
+      },
+      {
+        "row": 7,
+        "col": 3
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 4,
+        "col": 2
+      },
+      {
+        "row": 1,
+        "col": 5
+      }
+    ],
+    "score": 26.5,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "waypoint",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "waypoint",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 14,
+    "optimalMoves": 14
+  },
+  {
+    "id": 12,
+    "difficulty": "hard",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 14,
+    "waypointCount": 3,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 2
+      },
+      {
+        "row": 0,
+        "col": 5
+      },
+      {
+        "row": 1,
+        "col": 4
+      },
+      {
+        "row": 2,
+        "col": 1
+      },
+      {
+        "row": 2,
+        "col": 6
+      },
+      {
+        "row": 3,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 4,
+        "col": 2
+      },
+      {
+        "row": 4,
+        "col": 6
+      },
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 6,
+        "col": 1
+      },
+      {
+        "row": 6,
+        "col": 4
+      },
+      {
+        "row": 7,
+        "col": 2
+      },
+      {
+        "row": 7,
+        "col": 5
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 5,
+        "col": 2
+      },
+      {
+        "row": 3,
+        "col": 1
+      },
+      {
+        "row": 1,
+        "col": 5
+      }
+    ],
+    "score": 32,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "waypoint",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "waypoint",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "waypoint",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 16,
+    "optimalMoves": 16
+  },
+  {
+    "id": 13,
+    "difficulty": "expert",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 14,
+    "waypointCount": 3,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 3
+      },
+      {
+        "row": 1,
+        "col": 1
+      },
+      {
+        "row": 1,
+        "col": 5
+      },
+      {
+        "row": 2,
+        "col": 3
+      },
+      {
+        "row": 2,
+        "col": 6
+      },
+      {
+        "row": 3,
+        "col": 2
+      },
+      {
+        "row": 3,
+        "col": 4
+      },
+      {
+        "row": 4,
+        "col": 1
+      },
+      {
+        "row": 4,
+        "col": 5
+      },
+      {
+        "row": 5,
+        "col": 3
+      },
+      {
+        "row": 5,
+        "col": 6
+      },
+      {
+        "row": 6,
+        "col": 2
+      },
+      {
+        "row": 6,
+        "col": 4
+      },
+      {
+        "row": 7,
+        "col": 5
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 6,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 1,
+        "col": 3
+      }
+    ],
+    "score": 42,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "waypoint",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "waypoint",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 26,
+    "optimalMoves": 26
+  },
+  {
+    "id": 14,
+    "difficulty": "expert",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 15,
+    "waypointCount": 3,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 2
+      },
+      {
+        "row": 0,
+        "col": 5
+      },
+      {
+        "row": 1,
+        "col": 4
+      },
+      {
+        "row": 2,
+        "col": 1
+      },
+      {
+        "row": 2,
+        "col": 5
+      },
+      {
+        "row": 3,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 6
+      },
+      {
+        "row": 4,
+        "col": 2
+      },
+      {
+        "row": 4,
+        "col": 4
+      },
+      {
+        "row": 5,
+        "col": 1
+      },
+      {
+        "row": 5,
+        "col": 5
+      },
+      {
+        "row": 6,
+        "col": 3
+      },
+      {
+        "row": 6,
+        "col": 6
+      },
+      {
+        "row": 7,
+        "col": 2
+      },
+      {
+        "row": 7,
+        "col": 4
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 5,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 1
+      },
+      {
+        "row": 1,
+        "col": 6
+      }
+    ],
+    "score": 44.5,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "waypoint",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 28,
+    "optimalMoves": 28
+  },
+  {
+    "id": 15,
+    "difficulty": "expert",
+    "gridSize": 8,
+    "obstacleType": "fixed",
+    "wallCount": 16,
+    "waypointCount": 3,
+    "start": {
+      "row": 7,
+      "col": 0
+    },
+    "end": {
+      "row": 0,
+      "col": 7
+    },
+    "walls": [
+      {
+        "row": 0,
+        "col": 2
+      },
+      {
+        "row": 0,
+        "col": 4
+      },
+      {
+        "row": 1,
+        "col": 3
+      },
+      {
+        "row": 1,
+        "col": 6
+      },
+      {
+        "row": 2,
+        "col": 1
+      },
+      {
+        "row": 2,
+        "col": 4
+      },
+      {
+        "row": 3,
+        "col": 5
+      },
+      {
+        "row": 3,
+        "col": 6
+      },
+      {
+        "row": 4,
+        "col": 3
+      },
+      {
+        "row": 4,
+        "col": 6
+      },
+      {
+        "row": 5,
+        "col": 1
+      },
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 5,
+        "col": 5
+      },
+      {
+        "row": 6,
+        "col": 1
+      },
+      {
+        "row": 7,
+        "col": 3
+      },
+      {
+        "row": 7,
+        "col": 5
+      }
+    ],
+    "waypoints": [
+      {
+        "row": 6,
+        "col": 3
+      },
+      {
+        "row": 3,
+        "col": 2
+      },
+      {
+        "row": 1,
+        "col": 5
+      }
+    ],
+    "score": 41,
+    "renderGrid": [
+      [
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "end"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty",
+        "wall",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "empty",
+        "wall",
+        "wall",
+        "empty",
+        "empty"
+      ],
+      [
+        "empty",
+        "wall",
+        "empty",
+        "waypoint",
+        "empty",
+        "empty",
+        "empty",
+        "empty"
+      ],
+      [
+        "start",
+        "empty",
+        "empty",
+        "wall",
+        "empty",
+        "wall",
+        "empty",
+        "empty"
+      ]
+    ],
+    "valid": true,
+    "shortestPathLength": 24,
+    "optimalMoves": 24
+  }
+]

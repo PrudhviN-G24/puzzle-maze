@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Android build output (Capacitor)
+android/
+
+# macOS metadata
+.DS_Store
+
+# Windows thumbnails
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Environment files
+.env
+.env.local

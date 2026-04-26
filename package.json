@@ -1,0 +1,13 @@
+{
+  "name": "puzzle-maze",
+  "version": "1.0.0",
+  "description": "Puzzle Maze - MVP pathfinding puzzle game",
+  "main": "agents/orchestrator.js",
+  "scripts": {
+    "generate": "node agents/orchestrator.js",
+    "serve": "npx serve game/"
+  },
+  "devDependencies": {
+    "serve": "^14.2.6"
+  }
+}

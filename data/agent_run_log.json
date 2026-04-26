@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 15.5,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 2,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 16,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 3,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 16.5,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 4,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 17,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 5,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 17.5,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 6,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 18,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 7,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 22,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 8,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 22.5,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 9,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "medium",
+    "score": 23,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 10,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "hard",
+    "score": 26,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 11,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 14
+    },
+    "finalDifficulty": "hard",
+    "score": 26.5,
+    "shortestPathLength": 14
+  },
+  {
+    "id": 12,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 16
+    },
+    "finalDifficulty": "hard",
+    "score": 32,
+    "shortestPathLength": 16
+  },
+  {
+    "id": 13,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 26
+    },
+    "finalDifficulty": "expert",
+    "score": 42,
+    "shortestPathLength": 26
+  },
+  {
+    "id": 14,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 28
+    },
+    "finalDifficulty": "expert",
+    "score": 44.5,
+    "shortestPathLength": 28
+  },
+  {
+    "id": 15,
+    "attempts": 1,
+    "valid": true,
+    "validationResult": {
+      "valid": true,
+      "reason": "ok",
+      "shortestPathLength": 24
+    },
+    "finalDifficulty": "expert",
+    "score": 41,
+    "shortestPathLength": 24
+  }
+]
