@@ -1,0 +1,10 @@
+{
+  "name": "echoes-of-the-vault-phase1-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phase 1 React themed demo for Echoes of the Vault.",
+  "scripts": {
+    "start": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -m http.server 4173 --bind 127.0.0.1",
+    "serve": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe -m http.server 4173 --bind 127.0.0.1"
+  }
+}

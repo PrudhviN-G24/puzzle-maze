@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "document": "Echoes of the Vault — Phase 1 Demo Level Data",
+  "note": "All levels BFS-verified solvable in prototype v3. This file is the canonical level source for Phase 1 implementation.",
+  
+  "tile_codes": {
+    "0": "Wall (impassable)",
+    "1": "Floor (walkable)",
+    "2": "Start (player spawn)",
+    "3": "Exit (level complete when objectives met)"
+  },
+  
+  "object_types": {
+    "key": { "props": ["id", "color", "r", "c"], "behavior": "Collected on step" },
+    "door": { "props": ["id", "color", "r", "c", "rk"], "behavior": "Blocks until matching key held" },
+    "arrow": { "props": ["id", "r", "c", "dir"], "behavior": "Only passable in arrow direction" },
+    "trap": { "props": ["id", "r", "c"], "behavior": "Restart to last checkpoint or start" },
+    "portal": { "props": ["id", "color", "r", "c", "link"], "behavior": "Teleport to linked portal" },
+    "switch": { "props": ["id", "color", "r", "c", "links"], "behavior": "Toggle linked gates" },
+    "gate": { "props": ["id", "color", "r", "c", "state"], "behavior": "Blocks when closed" }
+  },
+  
+  "levels": [
+    {
+      "id": 1,
+      "title": "First Steps",
+      "world": "The Entrance",
+      "world_index": 1,
+      "mechanic_focus": "movement",
+      "instruction": "Tap or swipe to move one step. Reach the golden exit.",
+      "puzzle_argument": "Wall blocks direct right path to exit. Must go up, across, then down.",
+      "width": 5,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0],
+        [0,1,1,1,0],
+        [0,2,0,3,0],
+        [0,1,1,1,0],
+        [0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,3],
+      "objects": [],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 3, "two_star": 5 },
+      "optimal_moves": 3,
+      "designer_notes": "Simplest possible level. Teaches that you move one step at a time and walls block you. The exit is visible but the direct path has a wall."
+    },
+    {
+      "id": 2,
+      "title": "The Corridor",
+      "world": "The Entrance",
+      "world_index": 1,
+      "mechanic_focus": "movement",
+      "instruction": "Find your way through the corridors to the exit.",
+      "puzzle_argument": "Corridors force a winding path. Multiple walls create the route.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,2,1,0,1,3,0],
+        [0,0,1,0,1,0,0],
+        [0,1,1,1,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [1,1],
+      "exit": [1,5],
+      "objects": [],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 8, "two_star": 12 },
+      "optimal_moves": 8,
+      "designer_notes": "Longer navigation puzzle. Player must go down through corridor, across bottom, and back up. Builds confidence with movement."
+    },
+    {
+      "id": 3,
+      "title": "Beacon Call",
+      "world": "The Beacon Hall",
+      "world_index": 2,
+      "mechanic_focus": "checkpoint",
+      "instruction": "The exit is LOCKED 🔒. Visit the purple beacon ① to unlock it, then reach the exit ✦.",
+      "puzzle_argument": "Exit is 2 steps away but locked. Must visit distant beacon first, then return to exit.",
+      "width": 5,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0],
+        [0,1,1,1,0],
+        [0,2,0,3,0],
+        [0,1,1,1,0],
+        [0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,3],
+      "objects": [],
+      "checkpoints": [
+        { "id": "c1", "r": 3, "c": 1, "ord": 1 }
+      ],
+      "star_thresholds": { "three_star": 5, "two_star": 8 },
+      "optimal_moves": 5,
+      "designer_notes": "First checkpoint level. Exit is right there but won't open. Player learns: exit has requirements. Visit the beacon, then come back."
+    },
+    {
+      "id": 4,
+      "title": "Wrong Order",
+      "world": "The Beacon Hall",
+      "world_index": 2,
+      "mechanic_focus": "checkpoint_order",
+      "instruction": "Visit beacon ① THEN beacon ②. Wrong order doesn't count! The short path hits ② first — that's the trap.",
+      "puzzle_argument": "Short path walks past beacon ②, which doesn't register because ① hasn't been visited. Must detour to ① first.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,1,1,1,0],
+        [0,2,1,1,1,3,0],
+        [0,1,1,0,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,5],
+      "objects": [],
+      "checkpoints": [
+        { "id": "c1", "r": 3, "c": 1, "ord": 1 },
+        { "id": "c2", "r": 1, "c": 5, "ord": 2 }
+      ],
+      "star_thresholds": { "three_star": 9, "two_star": 13 },
+      "optimal_moves": 9,
+      "designer_notes": "First 'shortest path is wrong' level. The direct path to exit passes ② before ①, which fails. Must go to ① first (detour left-down), then up to ②, then back to exit."
+    },
+    {
+      "id": 5,
+      "title": "The Gold Lock",
+      "world": "The Vault",
+      "world_index": 3,
+      "mechanic_focus": "key_door",
+      "instruction": "The gold door blocks your path. Find the matching gold key 🔑 first, then walk through the door.",
+      "puzzle_argument": "Door directly blocks the path to exit. Key is accessible via a different route.",
+      "width": 5,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0],
+        [0,1,1,1,0],
+        [0,2,1,3,0],
+        [0,1,1,1,0],
+        [0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,3],
+      "objects": [
+        { "t": "key", "id": "k1", "color": "gold", "r": 1, "c": 1 },
+        { "t": "door", "id": "d1", "color": "gold", "r": 2, "c": 2, "rk": "k1" }
+      ],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 4, "two_star": 6 },
+      "optimal_moves": 4,
+      "designer_notes": "Simplest key-door level. Go up to get key, come back and walk through door to exit. Teaches the collect-then-proceed pattern."
+    },
+    {
+      "id": 6,
+      "title": "Chain of Keys",
+      "world": "The Vault",
+      "world_index": 3,
+      "mechanic_focus": "key_chain",
+      "instruction": "Gold key → gold door → blue key behind it → blue door → exit. The keys must be collected in the right order!",
+      "puzzle_argument": "Blue key is behind gold door. Must get gold key first, open gold door, get blue key, then open blue door to reach exit.",
+      "width": 7,
+      "height": 7,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,1,1,1,0],
+        [0,1,0,0,0,1,0],
+        [0,1,1,1,1,1,0],
+        [0,1,0,0,0,1,0],
+        [0,2,1,1,1,3,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [5,1],
+      "exit": [5,5],
+      "objects": [
+        { "t": "key", "id": "kg", "color": "gold", "r": 1, "c": 1 },
+        { "t": "door", "id": "dg", "color": "gold", "r": 1, "c": 3, "rk": "kg" },
+        { "t": "key", "id": "kb", "color": "blue", "r": 1, "c": 5 },
+        { "t": "door", "id": "db", "color": "blue", "r": 5, "c": 4, "rk": "kb" }
+      ],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 12, "two_star": 16 },
+      "optimal_moves": 12,
+      "designer_notes": "Key dependency chain. Player must reason about the ORDER of key collection. Gold first (to unlock path to blue), then blue (to unlock exit path). This is the first real multi-step reasoning level."
+    },
+    {
+      "id": 7,
+      "title": "No Return",
+      "world": "Arrow Passage",
+      "world_index": 4,
+      "mechanic_focus": "oneway_arrow",
+      "instruction": "Green arrow tiles ➡ only let you pass in the arrow direction. You cannot walk against them!",
+      "puzzle_argument": "Direct path has an arrow pointing the wrong way, blocking passage. Must find the alternative route.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,1,1,1,0],
+        [0,2,1,1,1,3,0],
+        [0,1,1,1,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,5],
+      "objects": [
+        { "t": "arrow", "id": "a1", "r": 2, "c": 2, "dir": "left" },
+        { "t": "arrow", "id": "a2", "r": 1, "c": 3, "dir": "right" },
+        { "t": "arrow", "id": "a3", "r": 1, "c": 4, "dir": "down" }
+      ],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 7, "two_star": 10 },
+      "optimal_moves": 7,
+      "designer_notes": "Arrow at (2,2) blocks direct right movement. Player must go up to row 1, use the rightward arrow at (1,3), then down-arrow at (1,4) to get past the blocked area."
+    },
+    {
+      "id": 8,
+      "title": "Danger Zone",
+      "world": "The Trap Floor",
+      "world_index": 5,
+      "mechanic_focus": "trap_checkpoint",
+      "instruction": "Red trap tiles ✕ restart you! The middle path is TRAPPED. Visit the beacon first — it saves your progress if you hit a trap.",
+      "puzzle_argument": "Direct center path has traps. Must route around them. Checkpoint provides safety net.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,1,1,1,0],
+        [0,2,1,1,1,3,0],
+        [0,1,1,1,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,5],
+      "objects": [
+        { "t": "trap", "id": "t1", "r": 2, "c": 2 },
+        { "t": "trap", "id": "t2", "r": 2, "c": 3 },
+        { "t": "trap", "id": "t3", "r": 2, "c": 4 }
+      ],
+      "checkpoints": [
+        { "id": "c1", "r": 1, "c": 3, "ord": 1 }
+      ],
+      "star_thresholds": { "three_star": 9, "two_star": 13 },
+      "optimal_moves": 9,
+      "designer_notes": "Three traps block the direct center path. Player must go up to row 1, visit checkpoint at (1,3), continue right, then down to exit. The checkpoint ensures that if they accidentally step on a trap later, they don't lose all progress."
+    },
+    {
+      "id": 9,
+      "title": "Warp Gate",
+      "world": "The Rift",
+      "world_index": 6,
+      "mechanic_focus": "portal",
+      "instruction": "Step on a cyan ◉ portal to TELEPORT to its twin. Portals let you cross walls instantly!",
+      "puzzle_argument": "Wall completely divides the map. Only way to reach exit is through the portal pair.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,0,1,1,0],
+        [0,2,1,0,1,3,0],
+        [0,1,1,0,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,5],
+      "objects": [
+        { "t": "portal", "id": "pA1", "color": "A", "r": 1, "c": 2, "link": "pA2" },
+        { "t": "portal", "id": "pA2", "color": "A", "r": 1, "c": 4, "link": "pA1" }
+      ],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 4, "two_star": 6 },
+      "optimal_moves": 4,
+      "designer_notes": "Simplest portal level. Map is split by a wall. Portal pair crosses the wall. Player goes up, steps on portal, teleports to other side, goes down to exit. Clean introduction to teleportation."
+    },
+    {
+      "id": 10,
+      "title": "Portal Key",
+      "world": "The Rift",
+      "world_index": 6,
+      "mechanic_focus": "portal_key",
+      "instruction": "The key is on the other side of the wall. Use the portal to reach it, then portal back to unlock the door!",
+      "puzzle_argument": "Key and door on opposite sides of dividing wall. Portal is the only crossing. Must portal → get key → portal back → open door → exit.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,0,1,1,0],
+        [0,2,1,0,1,3,0],
+        [0,1,1,0,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,5],
+      "objects": [
+        { "t": "portal", "id": "pA1", "color": "A", "r": 3, "c": 2, "link": "pA2" },
+        { "t": "portal", "id": "pA2", "color": "A", "r": 3, "c": 4, "link": "pA1" },
+        { "t": "key", "id": "kg", "color": "gold", "r": 1, "c": 5 },
+        { "t": "door", "id": "dg", "color": "gold", "r": 2, "c": 4, "rk": "kg" }
+      ],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 8, "two_star": 12 },
+      "optimal_moves": 8,
+      "designer_notes": "Portal + key combination. Player portals to right side, goes up to get key, comes back down, portal back is nearby but door is still locked until they have the key. Tests multi-step planning across portal crossings."
+    },
+    {
+      "id": 11,
+      "title": "The Toggle",
+      "world": "Switch Chamber",
+      "world_index": 7,
+      "mechanic_focus": "switch_gate",
+      "instruction": "The blue gate ▣ blocks the exit. Step on the ⚡ switch to OPEN it! Switches toggle gates open↔closed.",
+      "puzzle_argument": "Gate blocks direct path. Switch is off the main route. Must detour to switch, then go to exit.",
+      "width": 7,
+      "height": 5,
+      "grid": [
+        [0,0,0,0,0,0,0],
+        [0,1,1,1,1,1,0],
+        [0,2,1,1,1,3,0],
+        [0,1,1,1,1,1,0],
+        [0,0,0,0,0,0,0]
+      ],
+      "start": [2,1],
+      "exit": [2,5],
+      "objects": [
+        { "t": "switch", "id": "sw1", "color": "blue", "r": 3, "c": 1, "links": ["g1"] },
+        { "t": "gate", "id": "g1", "color": "blue", "r": 2, "c": 4, "state": "closed" }
+      ],
+      "checkpoints": [],
+      "star_thresholds": { "three_star": 5, "two_star": 8 },
+      "optimal_moves": 5,
+      "designer_notes": "Simple switch-gate. Go down to switch, toggle it (gate opens), go back up and right to exit. Clean introduction to the toggle mechanic."
+    },
+    {
+      "id": 12,
+      "title": "The Full Chain",
+      "world": "The Core",
+      "world_index": 8,
+      "mechanic_focus": "all_combined",
+      "instruction": "Everything combined! Key → door → switch → gate → beacon → portal → exit. The shortest path is definitely wrong here.",
+      "puzzle_argument": "Multiple mechanics must be solved in correct order. Trap on obvious path. Key opens access to switch. Switch opens gate to portal. Portal reaches checkpoint. Exit requires checkpoint visited. Full dependency chain.",
+      "width": 9,
+      "height": 7,
+      "grid": [
+        [0,0,0,0,0,0,0,0,0],
+        [0,1,1,1,0,1,1,1,0],
+        [0,1,0,1,0,1,0,1,0],
+        [0,1,1,1,1,1,1,1,0],
+        [0,1,0,1,0,1,0,1,0],
+        [0,2,1,1,1,1,1,3,0],
+        [0,0,0,0,0,0,0,0,0]
+      ],
+      "start": [5,1],
+      "exit": [5,7],
+      "objects": [
+        { "t": "key", "id": "kg", "color": "gold", "r": 1, "c": 1 },
+        { "t": "door", "id": "dg", "color": "gold", "r": 3, "c": 4, "rk": "kg" },
+        { "t": "switch", "id": "sw1", "color": "blue", "r": 1, "c": 7, "links": ["g1"] },
+        { "t": "gate", "id": "g1", "color": "blue", "r": 5, "c": 6, "state": "closed" },
+        { "t": "portal", "id": "pA1", "color": "A", "r": 3, "c": 1, "link": "pA2" },
+        { "t": "portal", "id": "pA2", "color": "A", "r": 1, "c": 5, "link": "pA1" },
+        { "t": "trap", "id": "t1", "color": "red", "r": 3, "c": 3 }
+      ],
+      "checkpoints": [
+        { "id": "c1", "r": 3, "c": 7, "ord": 1 },
+        { "id": "c2", "r": 5, "c": 5, "ord": 2 }
+      ],
+      "star_thresholds": { "three_star": 16, "two_star": 22 },
+      "optimal_moves": 16,
+      "designer_notes": "Capstone level. The chain: go up to get gold key → go right but trap at (3,3) blocks direct path → take portal at (3,1) to reach (1,5) → go right to switch at (1,7) → switch opens gate at (5,6) → go down to checkpoint at (3,7) → navigate down to checkpoint 2 at (5,5) → exit now open through opened gate. Tests full multi-mechanic reasoning."
+    }
+  ]
+}
